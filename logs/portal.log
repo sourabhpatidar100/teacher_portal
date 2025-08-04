@@ -1,0 +1,142 @@
+[2025-08-02 10:49:13,810] INFO portal [views.py:88] Expired session token encountered for teacher=Teacher1; deleting
+[2025-08-02 10:49:20,429] WARNING portal [views.py:170] Login attempt for non-existent username=Teacher1234
+[2025-08-02 10:49:25,090] WARNING portal [views.py:170] Login attempt for non-existent username=Teacher1234
+[2025-08-02 10:49:33,223] INFO portal [views.py:76] Created new session for teacher=Teacher1, expires_at=2025-08-02 11:49:33.219535+00:00
+[2025-08-02 10:49:33,229] INFO portal [views.py:161] Successful login for teacher=Teacher1
+[2025-08-02 10:49:49,487] INFO portal [views.py:113] AuditLog: teacher=Teacher1 action=update student=5 old=100 new=50
+[2025-08-02 10:50:04,653] INFO portal [views.py:113] AuditLog: teacher=Teacher1 action=update student=5 old=50 new=60
+[2025-08-03 09:42:00,671] INFO portal [views.py:89] Expired session token encountered for teacher=Teacher1; deleting
+[2025-08-03 09:42:09,745] INFO portal [views.py:77] Created new session for teacher=Teacher1, expires_at=2025-08-03 10:42:09.741760+00:00
+[2025-08-03 09:42:09,750] INFO portal [views.py:162] Successful login for teacher=Teacher1
+[2025-08-03 09:42:36,771] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=update student=5 old=60 new=80
+[2025-08-03 09:45:19,566] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=update student=5 old=80 new=100
+[2025-08-03 09:56:36,537] WARNING portal [views.py:223] Attempt to exceed marks cap for student=5 by teacher=Teacher1
+[2025-08-03 09:57:23,250] INFO portal [views.py:99] Session destroyed for token=8382b562c210317cc530e329f339e0ebb872e7acc2bc4cccb71730493872caf9
+[2025-08-03 09:57:31,715] INFO portal [views.py:77] Created new session for teacher=Teacher1, expires_at=2025-08-03 10:57:31.711603+00:00
+[2025-08-03 09:57:31,716] INFO portal [views.py:162] Successful login for teacher=Teacher1
+[2025-08-03 09:57:51,682] WARNING portal [views.py:223] Attempt to exceed marks cap for student=5 by teacher=Teacher1
+[2025-08-03 10:01:06,361] WARNING portal [views.py:226] Attempt to exceed marks cap for student=5 by teacher=Teacher1
+[2025-08-03 10:01:10,432] WARNING portal [views.py:226] Attempt to exceed marks cap for student=5 by teacher=Teacher1
+[2025-08-03 10:02:08,299] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=update student=4 old=40 new=50
+[2025-08-03 10:02:22,361] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=add student=12 old=None new=20
+[2025-08-03 10:02:29,433] INFO portal [views.py:99] Session destroyed for token=33df48f19c5d488702a32521971c5a9caf88abe6512e2b561614cba411b51ed8
+[2025-08-03 10:02:41,424] INFO portal [views.py:77] Created new session for teacher=Teacher2, expires_at=2025-08-03 11:02:41.419259+00:00
+[2025-08-03 10:02:41,425] INFO portal [views.py:162] Successful login for teacher=Teacher2
+[2025-08-03 10:03:33,132] INFO portal [views.py:114] AuditLog: teacher=Teacher2 action=add student=13 old=None new=0
+[2025-08-03 10:04:16,018] INFO portal [views.py:99] Session destroyed for token=6df01759ae2cc8099f4c95970ca842af12a3d846dc3d4412f935e205a031b387
+[2025-08-03 10:09:22,954] INFO portal [views.py:77] Created new session for teacher=Teacher1, expires_at=2025-08-03 11:09:22.950858+00:00
+[2025-08-03 10:09:22,955] INFO portal [views.py:162] Successful login for teacher=Teacher1
+[2025-08-03 10:09:42,831] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=add student=14 old=None new=23
+[2025-08-03 10:10:13,017] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=add student=15 old=None new=10
+[2025-08-03 15:24:31,716] INFO portal [views.py:89] Expired session token encountered for teacher=Teacher1; deleting
+[2025-08-03 15:24:42,199] INFO portal [views.py:77] Created new session for teacher=Teacher1, expires_at=2025-08-03 16:24:42.195123+00:00
+[2025-08-03 15:24:42,205] INFO portal [views.py:162] Successful login for teacher=Teacher1
+[2025-08-03 15:24:47,525] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=delete student=5 old=100 new=None
+[2025-08-03 15:25:02,925] INFO portal [views.py:99] Session destroyed for token=1d36dad43517dcbbec7c86584d6c4f0a92a85702c85cc5cd1a4f0973486d3a43
+[2025-08-03 15:25:10,887] INFO portal [views.py:77] Created new session for teacher=Teacher2, expires_at=2025-08-03 16:25:10.883890+00:00
+[2025-08-03 15:25:10,888] INFO portal [views.py:162] Successful login for teacher=Teacher2
+[2025-08-03 15:26:00,797] INFO portal [views.py:99] Session destroyed for token=31fac484f50ce737c8bda0646a6a2212f5b052d11558e1a17c71c074efdca4f3
+[2025-08-03 15:26:08,502] INFO portal [views.py:77] Created new session for teacher=Teacher1, expires_at=2025-08-03 16:26:08.495741+00:00
+[2025-08-03 15:26:08,502] INFO portal [views.py:162] Successful login for teacher=Teacher1
+[2025-08-03 15:26:30,649] INFO portal [views.py:77] Created new session for teacher=Teacher1, expires_at=2025-08-03 16:26:30.645694+00:00
+[2025-08-03 15:26:30,650] INFO portal [views.py:162] Successful login for teacher=Teacher1
+[2025-08-03 15:26:43,787] ERROR portal [views.py:249] Validation error creating student for teacher=Teacher1: {'__all__': ['Constraint “unique_student_per_teacher_case_insensitive” is violated.']}
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 246, in form_valid
+    student.full_clean()
+  File "/home/dell/.pyenv/versions/3.10.18/lib/python3.10/site-packages/django/db/models/base.py", line 1679, in full_clean
+    raise ValidationError(errors)
+django.core.exceptions.ValidationError: {'__all__': ['Constraint “unique_student_per_teacher_case_insensitive” is violated.']}
+[2025-08-03 15:26:54,888] ERROR portal [views.py:249] Validation error creating student for teacher=Teacher1: {'__all__': ['Constraint “unique_student_per_teacher_case_insensitive” is violated.']}
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 246, in form_valid
+    student.full_clean()
+  File "/home/dell/.pyenv/versions/3.10.18/lib/python3.10/site-packages/django/db/models/base.py", line 1679, in full_clean
+    raise ValidationError(errors)
+django.core.exceptions.ValidationError: {'__all__': ['Constraint “unique_student_per_teacher_case_insensitive” is violated.']}
+[2025-08-03 15:27:12,333] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=add student=16 old=None new=10
+[2025-08-03 15:27:30,024] ERROR portal [views.py:249] Validation error creating student for teacher=Teacher1: {'__all__': ['Constraint “unique_student_per_teacher_case_insensitive” is violated.']}
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 246, in form_valid
+    student.full_clean()
+  File "/home/dell/.pyenv/versions/3.10.18/lib/python3.10/site-packages/django/db/models/base.py", line 1679, in full_clean
+    raise ValidationError(errors)
+django.core.exceptions.ValidationError: {'__all__': ['Constraint “unique_student_per_teacher_case_insensitive” is violated.']}
+[2025-08-03 15:34:40,020] INFO portal [views.py:114] AuditLog: teacher=Teacher1 action=update student=14 old=23 new=33
+[2025-08-03 16:26:39,209] INFO portal [utils.py:66] Session destroyed for token=2749b5edbf00a918bd1c4cd83d3e358f00be1c69f29611c38b4ab7fb80ac635e
+[2025-08-03 16:28:22,683] WARNING portal [views.py:88] Invalid password for username=admin
+[2025-08-03 16:28:25,159] WARNING portal [views.py:88] Invalid password for username=admin
+[2025-08-03 16:28:39,278] INFO portal [utils.py:63] Created new session for teacher=Teacher1, expires_at=2025-08-03 17:28:39.273244+00:00
+[2025-08-03 16:28:39,287] INFO portal [views.py:84] Successful login for teacher=Teacher1
+[2025-08-03 16:28:50,516] INFO portal [views.py:45] AuditLog: teacher=Teacher1 action=delete student=7 old=0 new=None
+[2025-08-03 16:29:14,896] INFO portal [views.py:45] AuditLog: teacher=Teacher1 action=add student=17 old=None new=100
+[2025-08-03 16:29:40,846] INFO portal [views.py:45] AuditLog: teacher=Teacher1 action=update student=17 old=100 new=100
+[2025-08-03 16:30:06,977] WARNING portal [views.py:216] EditStudentView marks out of bounds for student=17 by teacher=Teacher1
+[2025-08-03 16:30:18,816] WARNING portal [views.py:216] EditStudentView marks out of bounds for student=17 by teacher=Teacher1
+[2025-08-03 16:31:44,922] INFO portal [utils.py:73] Session destroyed for token=ea937bdf0b6cb7f75545cd2bb9a8dd3c919fdb37e520750087c74bfe1d934bee
+[2025-08-03 16:37:28,573] INFO portal [utils.py:80] Created new session for teacher=Teacher1, expires_at=2025-08-03 17:37:28.566911+00:00
+[2025-08-03 16:37:28,578] INFO portal [views.py:93] Successful login for teacher=Teacher1
+[2025-08-03 16:37:37,483] INFO portal [views.py:46] AuditLog: teacher=Teacher1 action=update student=3 old=60 new=69
+[2025-08-03 16:40:16,137] INFO portal [views.py:46] AuditLog: teacher=Teacher1 action=update student=14 old=33 new=43
+[2025-08-03 16:56:35,195] INFO portal [utils.py:110] Session destroyed for token=16165b7e1b748a9c1aa0057ce6070530d684d8d9475e8151de0fdb350573c0f9
+[2025-08-03 16:56:45,873] INFO portal [utils.py:80] Created new session for teacher=Teacher2, expires_at=2025-08-03 17:56:45.869022+00:00
+[2025-08-03 16:56:45,874] INFO portal [views.py:322] Successful login for teacher=Teacher2
+[2025-08-03 16:57:36,038] ERROR portal [views.py:520] Unexpected error in DeleteStudentView: name 'AuditLog' is not defined
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 512, in post
+    log_action(self.request.teacher, student, 'delete', student.marks, None)
+  File "/home/dell/Documents/TeacherPortal/portal/utils.py", line 122, in log_action
+    AuditLog.objects.create(
+NameError: name 'AuditLog' is not defined
+[2025-08-03 16:57:42,172] ERROR portal [views.py:520] Unexpected error in DeleteStudentView: name 'AuditLog' is not defined
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 512, in post
+    log_action(self.request.teacher, student, 'delete', student.marks, None)
+  File "/home/dell/Documents/TeacherPortal/portal/utils.py", line 122, in log_action
+    AuditLog.objects.create(
+NameError: name 'AuditLog' is not defined
+[2025-08-03 17:03:14,789] ERROR portal [views.py:520] Unexpected error in DeleteStudentView: name 'AuditLog' is not defined
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 512, in post
+    log_action(self.request.teacher, student, 'delete', student.marks, None)
+  File "/home/dell/Documents/TeacherPortal/portal/utils.py", line 122, in log_action
+    AuditLog.objects.create(
+NameError: name 'AuditLog' is not defined
+[2025-08-03 17:03:51,502] ERROR portal [views.py:521] Unexpected error in DeleteStudentView: name 'AuditLog' is not defined
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 513, in post
+    log_action(self.request.teacher, student, 'delete', student.marks, None)
+  File "/home/dell/Documents/TeacherPortal/portal/utils.py", line 122, in log_action
+    AuditLog.objects.create(
+NameError: name 'AuditLog' is not defined
+[2025-08-03 17:05:45,933] ERROR portal [views.py:520] Unexpected error in DeleteStudentView: name 'AuditLog' is not defined
+Traceback (most recent call last):
+  File "/home/dell/Documents/TeacherPortal/portal/views.py", line 512, in post
+    log_action(self.request.teacher, student, 'delete', student.marks, None)
+  File "/home/dell/Documents/TeacherPortal/portal/utils.py", line 122, in log_action
+    AuditLog.objects.create(
+NameError: name 'AuditLog' is not defined
+[2025-08-03 17:07:25,431] INFO portal [utils.py:129] AuditLog: teacher=Teacher2 action=delete student=13 old=0 new=None
+[2025-08-03 17:07:31,799] INFO portal [utils.py:129] AuditLog: teacher=Teacher2 action=delete student=9 old=0 new=None
+[2025-08-03 17:07:35,106] INFO portal [utils.py:129] AuditLog: teacher=Teacher2 action=delete student=10 old=100 new=None
+[2025-08-03 17:07:39,786] INFO portal [utils.py:129] AuditLog: teacher=Teacher2 action=delete student=11 old=80 new=None
+[2025-08-03 17:07:43,586] INFO portal [utils.py:129] AuditLog: teacher=Teacher2 action=delete student=8 old=50 new=None
+[2025-08-03 17:08:05,405] INFO portal [utils.py:110] Session destroyed for token=27388bd1f09524750351c4db2c00bcce0d5a787a608f8fe6f9925efe18593bf0
+[2025-08-04 06:36:12,159] INFO portal [utils.py:109] Created new session for teacher=Teacher3, expires_at=2025-08-04 07:36:12.155202+00:00
+[2025-08-04 06:36:12,164] INFO portal [views.py:90] Successful login for teacher=Teacher3
+[2025-08-04 06:36:28,967] INFO portal [utils.py:185] AuditLog: teacher=Teacher3 action=add student=18 old=None new=20
+[2025-08-04 06:36:32,915] INFO portal [utils.py:156] Session destroyed for token=2b714be20b2afba1889b863eb71fac8ce87f65afae0902d9d3e181a5dad804a4
+[2025-08-04 06:36:48,760] INFO portal [utils.py:109] Created new session for teacher=Teacher2, expires_at=2025-08-04 07:36:48.754485+00:00
+[2025-08-04 06:36:48,761] INFO portal [views.py:90] Successful login for teacher=Teacher2
+[2025-08-04 07:06:48,167] WARNING portal [views.py:118] Login attempt for non-existent username=Teacher1
+[2025-08-04 07:06:52,387] WARNING portal [views.py:118] Login attempt for non-existent username=Teacher1
+[2025-08-04 07:09:26,090] WARNING portal [views.py:118] Login attempt for non-existent username=Teacher1
+[2025-08-04 07:10:15,095] INFO portal [utils.py:109] Created new session for teacher=teacher1, expires_at=2025-08-04 08:10:15.089103+00:00
+[2025-08-04 07:10:15,101] INFO portal [views.py:90] Successful login for teacher=teacher1
+[2025-08-04 07:10:39,296] INFO portal [utils.py:156] Session destroyed for token=d9cad90c9bf7b1dcadbd704ca184ffc910accf3ab9ed0ecc28de14dcf0fa3670
+[2025-08-04 07:10:47,710] INFO portal [utils.py:109] Created new session for teacher=teacher2, expires_at=2025-08-04 08:10:47.706279+00:00
+[2025-08-04 07:10:47,711] INFO portal [views.py:90] Successful login for teacher=teacher2
+[2025-08-04 07:10:53,446] INFO portal [utils.py:156] Session destroyed for token=f451e79f502d47bc214769f0321913bca6ac2ae853b81f37faada484b1bbfcd0
+[2025-08-04 07:11:10,861] INFO portal [utils.py:109] Created new session for teacher=teacher3, expires_at=2025-08-04 08:11:10.855572+00:00
+[2025-08-04 07:11:10,862] INFO portal [views.py:90] Successful login for teacher=teacher3
+[2025-08-04 07:11:18,340] INFO portal [utils.py:156] Session destroyed for token=6319d3c6ebe3cbff7dec0ee0b7e07c0ff0ce93855f01cc85652e581891b2e8c6
